@@ -1,5 +1,7 @@
 # PMA_Analysis_MATLAB_Scripts
 
+> **Outdated.** Replaced by FCXD_SVv1, https://github.com/samvaillanc0urt/FCXD_SVv1
+
 MATLAB pipeline for **platform-mediated avoidance (PMA)** in mice. It takes behavior-rig video through pose tracking to per-tone platform and reward-zone behavior, then to a group Excel workbook and PDF reports. It also analyzes TDT fiber photometry. It was built for TMS vs. sham cohorts.
 
 ## Pipeline
